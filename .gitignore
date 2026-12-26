@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+backend/data/uploads/*
+backend/data/snapshots/*
+backend/data/outputs/*
+backend/data/violations.json
+!backend/data/uploads/.gitkeep
+!backend/data/snapshots/.gitkeep
+!backend/data/outputs/.gitkeep
